@@ -1,0 +1,40 @@
+{
+  "clientes": [
+    {
+      "id": "5Lj3idmm1Gs",
+      "nome": "GUILHERME DA SI",
+      "cpf": "036.354.839-40",
+      "email": "guilhermetuba@gmail.com"
+    },
+    {
+      "nome": "Fernanda Claudino Gonçalves",
+      "cpf": "040.552.789-69",
+      "email": "guilhermetuba@gmail.com",
+      "id": "dj9blihP9vE"
+    }
+  ],
+  "contas": [
+    {
+      "numero": 7,
+      "clienteId": "5Lj3idmm1Gs",
+      "tipo": "Corrente",
+      "saldo": 500,
+      "status": "Ativa",
+      "id": "XkC1plZtvbQ"
+    }
+  ],
+  "transacoes": [
+    {
+      "contaId": "XkC1plZtvbQ",
+      "tipo": "Deposito",
+      "valor": 500,
+      "novoSaldo": 500,
+      "data": "30/03/2026",
+      "id": "WnOhkg3Q1FM"
+    }
+  ],
+  "config": {
+    "ultimoNumeroConta": 7
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
